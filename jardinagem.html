@@ -83,17 +83,13 @@
   }
   .brand-block{
     display:flex;
-    align-items:baseline;
+    align-items:center;
   }
-  .wordmark{
-    font-family:var(--display);
-    font-weight:700;
-    font-size:20px;
-    letter-spacing:-0.02em;
-    text-decoration:none;
-    color:var(--text-dark);
+  .wordmark img{
+    display:block;
+    width:180px;
+    height:auto;
   }
-  .wordmark span{ color:var(--leaf); }
   .brand-tag{
     margin-left:12px;
     font-family:var(--mono);
@@ -336,7 +332,7 @@
   <header>
     <nav>
       <div class="brand-block">
-        <a href="index.html" class="wordmark">Result<span>Speed</span></a>
+        <a href="index.html" class="wordmark"><img src="result-speed-logo-3-sem-slogan.svg" alt="Result Speed" width="500" height="110"></a>
         <span class="brand-tag">para empresas de jardinagem</span>
       </div>
       <a href="https://wa.me/5541996203188" class="nav-cta" target="_blank" rel="noopener">Falar no WhatsApp</a>
